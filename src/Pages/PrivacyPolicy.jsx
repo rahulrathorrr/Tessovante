@@ -108,7 +108,7 @@ export default function PrivacyPolicy() {
             <h3 className="text-xl font-bold text-gray-900 mb-2">9. Contact</h3>
             <p className="text-gray-900 font-medium">TESSOVANTE SOLUTION PRIVATE LIMITED</p>
             <p>Hyderabad, Telangana, India</p>
-            <p>Email: <a href="mailto:support@tessovante.in" className="text-blue-600 hover:underline">support@tessovante.in</a></p>
+            <p>Email: <a href="mailto:Info@tessovantesol.in" className="text-blue-600 hover:underline">Info@tessovantesol.in</a></p>
           </section>
 
         </motion.div>

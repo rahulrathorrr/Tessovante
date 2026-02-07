@@ -66,8 +66,8 @@ export default function Footer() {
                             {/* Email */}
                             <li className="flex items-center gap-3">
                                 <Mail className="w-5 h-5 text-blue-600 flex-shrink-0" />
-                                <a href="mailto:support@tessovante.in" className="hover:text-white transition-colors">
-                                    support@tessovante.in
+                                <a href="mailto:Info@tessovantesol.in" className="hover:text-white transition-colors">
+                                    Info@tessovantesol.in
                                 </a>
                             </li>
 

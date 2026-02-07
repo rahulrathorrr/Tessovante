@@ -87,8 +87,8 @@ export default function Contact() {
                 </div>
                 <div>
                   <h4 className="font-bold text-gray-900 text-sm mb-1">Email Us</h4>
-                  <a href="mailto:support@tessovante.in" className="text-gray-600 text-sm hover:text-blue-600 transition-colors">
-                    support@tessovante.in
+                  <a href="mailto:Info@tessovantesol.in" className="text-gray-600 text-sm hover:text-blue-600 transition-colors">
+                    Info@tessovantesol.in
                   </a>
                   <p className="text-xs text-gray-400 mt-1">We usually reply within 24 hours.</p>
                 </div>
